@@ -8,7 +8,7 @@ The application follows a **layered architecture** built with Spring Boot, suppo
 
 ### Database Architecture
 
-The application uses two databases:
+The application uses two databases: 
 
 - **MySQL:** Stores relational data, including patients, doctors, appointments, and administrators. It uses Spring Data JPA with entity models.
 - **MongoDB:** Stores prescription data using document-based models.
